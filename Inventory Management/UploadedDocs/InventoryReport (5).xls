@@ -1,0 +1,33 @@
+<div>
+	<table cellspacing="0" rules="all" border="1" style="border-collapse:collapse;">
+		<tr>
+			<th scope="col">ProductID</th><th scope="col">Category</th><th scope="col">Specification</th><th scope="col">ItemsBefore</th><th scope="col">ItemsNow</th><th scope="col">Date</th>
+		</tr><tr>
+			<td>P001</td><td>Propellers</td><td>2-Blade, Carbon Fiber</td><td>50</td><td>35</td><td>2025-04-10</td>
+		</tr><tr>
+			<td>P002</td><td>Motors</td><td>2200KV Brushless</td><td>40</td><td>30</td><td>2025-04-09</td>
+		</tr><tr>
+			<td>P003</td><td>Controllers</td><td>F4 Flight Controller</td><td>25</td><td>20</td><td>2025-04-08</td>
+		</tr><tr>
+			<td>P004</td><td>Batteries</td><td>3S 2200mAh LiPo</td><td>60</td><td>45</td><td>2025-04-10</td>
+		</tr><tr>
+			<td>P005</td><td>GPS</td><td>Ublox NEO-M8N</td><td>15</td><td>10</td><td>2025-04-07</td>
+		</tr><tr>
+			<td>P006</td><td>ESC</td><td>30A BLHeli_S</td><td>40</td><td>28</td><td>2025-04-10</td>
+		</tr><tr>
+			<td>P007</td><td>Frames</td><td>5-inch Carbon Fiber</td><td>20</td><td>18</td><td>2025-04-06</td>
+		</tr><tr>
+			<td>P008</td><td>FPVFrame</td><td>Lightweight Racing</td><td>10</td><td>9</td><td>2025-04-04</td>
+		</tr><tr>
+			<td>P009</td><td>FPVCamera</td><td>1200TVL CMOS</td><td>18</td><td>16</td><td>2025-04-03</td>
+		</tr><tr>
+			<td>P010</td><td>Transmitter</td><td>FrSky X9 Lite</td><td>8</td><td>7</td><td>2025-04-02</td>
+		</tr><tr>
+			<td>P011</td><td>Sensors</td><td>Barometer BMP280</td><td>30</td><td>25</td><td>2025-04-01</td>
+		</tr><tr>
+			<td>P012</td><td>Tools</td><td>Soldering Kit</td><td>12</td><td>10</td><td>2025-03-31</td>
+		</tr><tr>
+			<td>P013</td><td>Others</td><td>Heat Shrink Tubing</td><td>100</td><td>80</td><td>2025-04-10</td>
+		</tr>
+	</table>
+</div>

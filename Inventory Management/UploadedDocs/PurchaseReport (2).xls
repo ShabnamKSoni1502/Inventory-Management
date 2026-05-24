@@ -1,0 +1,11 @@
+<div>
+	<table class="report-table" cellspacing="0" rules="all" border="1" id="MainContent1_gvPurchaseReport" style="border-collapse:collapse;">
+		<tr>
+			<th scope="col">Purchase ID</th><th scope="col">Item Type</th><th scope="col">Item Name</th><th scope="col">Specification</th><th scope="col">Quantity</th><th scope="col">Date</th><th scope="col">Price</th><th scope="col">Payment Method</th><th scope="col">Source</th><th scope="col">Return Status</th><th scope="col">Refund Status</th><th scope="col">Refund Date</th>
+		</tr><tr>
+			<td>PR0001</td><td>Composite</td><td>Frame, ESC</td><td>for educatinal</td><td>10</td><td>15 Apr 2025</td><td>₹ 10,000.00</td><td>Online Transfer</td><td>robu</td><td>Returned</td><td>Refunded</td><td>24 Apr 2025</td>
+		</tr><tr>
+			<td>PR0002</td><td>Single</td><td>Camera</td><td>high resolution</td><td>1</td><td>15 Apr 2025</td><td>₹ 25,000.00</td><td>UPI</td><td>robu</td><td>Pending</td><td>Pending</td><td>&nbsp;</td>
+		</tr>
+	</table>
+</div>

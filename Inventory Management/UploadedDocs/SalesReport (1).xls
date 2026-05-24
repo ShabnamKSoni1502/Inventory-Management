@@ -1,0 +1,15 @@
+<div>
+	<table class="report-table" cellspacing="0" rules="all" border="1" id="MainContent1_gvSalesReport" style="border-collapse:collapse;">
+		<tr>
+			<th scope="col">Product ID</th><th scope="col">Category</th><th scope="col">Specification</th><th scope="col">Item Sold</th><th scope="col">Date</th><th scope="col">Revenue</th>
+		</tr><tr>
+			<td>I001</td><td>Battery</td><td>3S 2200mAh Li-ion</td><td>15</td><td>07 Apr 2025</td><td>₹ 45,000.00</td>
+		</tr><tr>
+			<td>I002</td><td>Motor</td><td>2205 2300KV Brushless</td><td>20</td><td>09 Apr 2025</td><td>₹ 60,000.00</td>
+		</tr><tr>
+			<td>I003</td><td>Propeller</td><td>5x3.5 Tri-Blade</td><td>50</td><td>10 Apr 2025</td><td>₹ 25,000.00</td>
+		</tr><tr>
+			<td>I004</td><td>Flight Controller</td><td>F4 Board with OSD</td><td>10</td><td>12 Apr 2025</td><td>₹ 40,000.00</td>
+		</tr>
+	</table>
+</div>
